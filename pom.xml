@@ -27,7 +27,7 @@
         <maven.checkstyle.plugin>3.1.0</maven.checkstyle.plugin>
         <maven.resources.plugin>3.0.2</maven.resources.plugin>
         <nettry.transport.version>4.1.59.Final</nettry.transport.version>
-        <reactor.netty.core.version>1.0.4</reactor.netty.core.version>
+        <reactor.netty.core.version>1.0.39</reactor.netty.core.version>
         <slf4j.core>1.7.21</slf4j.core>
         <micrometer.core>1.7.5</micrometer.core>
         <dropwizard.metrics>4.2.4</dropwizard.metrics>
