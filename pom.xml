@@ -39,7 +39,7 @@
         <junit.platform.version>1.5.2</junit.platform.version>
         <mockito.version>2.28.2</mockito.version>
         <jaxb.api.version>2.4.0-b180830.0359</jaxb.api.version>
-        <checkstyle.version>8.22</checkstyle.version>
+        <checkstyle.version>8.29</checkstyle.version>
         <maven-checkstyle-plugin.version>3.1.2</maven-checkstyle-plugin.version>
     </properties>
 
